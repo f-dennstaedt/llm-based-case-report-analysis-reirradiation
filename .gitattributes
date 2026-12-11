@@ -1,0 +1,3 @@
+# Preserve the exact bytes covered by the extraction bundle checksums.
+extraction/*.py -text
+extraction/*.json -text

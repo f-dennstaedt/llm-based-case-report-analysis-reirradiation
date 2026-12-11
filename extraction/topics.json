@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "f19119a8-213f-44b6-ae90-5d8e910a0365",
+    "cdeVersion": 1,
+    "name": "Is this a Case Report reporting on the history of a single, human patient?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "ba51a6ed-4bd4-42be-9baa-5def2a359448",
+        "name": "TRUE"
+      },
+      {
+        "id": "fa0986c5-5f89-435b-bad5-5c7853f267c8",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "1cfd9b8d-da74-4b16-907d-4d36b13a8690",
+    "cdeVersion": 1,
+    "name": "Did the patient receive radiation therapy?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "2629430e-10db-4833-8436-b2137c81d3e7",
+        "name": "TRUE"
+      },
+      {
+        "id": "00d2e884-4caa-4dcd-8d79-847d0777ce98",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "a7e0dbb0-ed3c-4396-8a96-bf554f1e3c6f",
+    "cdeVersion": 1,
+    "name": "Did the patient receive more than one radiation therapy, meaning several independent treatment courses ?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "1379f396-eca7-4783-bff9-48d342683a35",
+        "name": "TRUE"
+      },
+      {
+        "id": "6831a3bb-0e8c-4c85-b630-3d464f210127",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1cfd9b8d-da74-4b16-907d-4d36b13a8690==2629430e-10db-4833-8436-b2137c81d3e7",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "1da2d323-f495-4303-bbbd-39d8c4a8e335",
+    "cdeVersion": 1,
+    "name": "For this patient with multiple courses of radiation therapy, was a previously irradiated region treated again (re-irradiation)?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+        "name": "TRUE"
+      },
+      {
+        "id": "6e854582-2ae8-4e42-9b5e-88212a66a1ad",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "a7e0dbb0-ed3c-4396-8a96-bf554f1e3c6f==1379f396-eca7-4783-bff9-48d342683a35",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "497412a3-b5b0-47a7-8369-d227595b5a2f",
+    "cdeVersion": 1,
+    "name": "Is it mentioned that the patient is male?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "78cb3d3a-5ebf-49ef-9889-fabc0ae679dc",
+        "name": "TRUE"
+      },
+      {
+        "id": "1d2ca6f0-4e25-41a5-96f5-6d4ac20e80d0",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "5e47edf9-40ca-4175-9e82-6a831cb618aa",
+    "cdeVersion": 1,
+    "name": "Is it mentioned that the patient is female?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "6f0acd00-b098-4002-b4ee-7177e5524bdf",
+        "name": "TRUE"
+      },
+      {
+        "id": "214757f4-ecd9-4567-b065-481e68fa1e54",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "(497412a3-b5b0-47a7-8369-d227595b5a2f==1d2ca6f0-4e25-41a5-96f5-6d4ac20e80d0&&(1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8))",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "e0bea31b-a38a-421e-864d-516782b3bef1",
+    "cdeVersion": 1,
+    "name": "What is the age of the patient in years? (If no age is mentioned, the answer is 0)",
+    "topic_data": "number",
+    "categories": [],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful extractor. You select the correct number value for the topic. The topic of the extraction is '[TOPIC]'. QUESTION: The text for the extraction is '[TEXT]'. Provide the correct number value in curly brackets like this: '{NUMBERVALUE}'",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "995184c9-ab1a-43fb-b1e2-1b592724e04a",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Did the patient receive more than two irradiations for the same region (TRUE) or exactly 2 (FALSE)?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "7cc8d9b1-ca0c-4080-a6e5-b963a84334d4",
+        "name": "TRUE"
+      },
+      {
+        "id": "84bd7bf8-3100-4669-ae51-9c2c4bdc211f",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "a1d1b323-564e-4c3d-b8e2-5a8d24bc72e0",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the patient irradiated again because of the same disease as in the first radiation therapy course?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "26fcb3cb-050b-40f0-8585-0c5a378377e8",
+        "name": "TRUE"
+      },
+      {
+        "id": "a4cd9e9f-376c-4d28-8296-84eef2cb0c23",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "faaef314-8f9c-4ebe-8ceb-7776014ccd82",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the indication for re-irradiation was an in-field recurrence?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "68a85574-3f6d-4839-bd88-ef8fd77deaaa",
+        "name": "TRUE"
+      },
+      {
+        "id": "304e3696-50d0-4bee-a196-26f7f325cbe9",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "6810687a-915e-43a7-87bf-d2397c4631ad",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the indication for re-irradiation was pain? ",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "67717fa2-71b3-4fca-acf4-12a796d894ea",
+        "name": "TRUE"
+      },
+      {
+        "id": "9f089a43-b556-4e69-8a95-a128e4bfeaca",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "1d0bb811-84aa-44c5-9400-5436613ecd46",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the patient irradiated again because of a second independent disease? ",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "926829fd-cb2b-4ab1-84e5-cb7a62d01455",
+        "name": "TRUE"
+      },
+      {
+        "id": "91b9e9bb-015f-4114-83de-1b0883a8aba6",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "c7a22b88-e529-4d92-bb73-976b8d9e3d23",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was this re-irradiation therapy done to treat a malignant cancer disease? ",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "a81d257c-8f53-49fe-8cf0-a83ec8166596",
+        "name": "TRUE"
+      },
+      {
+        "id": "18a5109c-7eeb-45a4-858f-e56c83513b5e",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "2a6d4627-7a05-4552-825d-66d29317a499",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was this re-irradiation therapy done to treat a benign disease?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "98397939-cf45-4070-b165-f6e8ce7bb0a7",
+        "name": "TRUE"
+      },
+      {
+        "id": "980084c8-d000-4695-9b00-855996cab821",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "885b02f6-7a4b-4e77-9ee2-abcd1b5c07dc",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a lymphoma?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "b77b1355-4fe6-4f99-a5ef-f30039110273",
+        "name": "TRUE"
+      },
+      {
+        "id": "e92b367f-8364-4975-97ed-920f94f5d60d",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "6ce4bf2b-2a36-41b0-9331-8e24dce48364",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a Head and Neck cancer?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "580b169b-7cc8-47e9-ac07-5cff7cae9249",
+        "name": "TRUE"
+      },
+      {
+        "id": "f4c9f057-cc4d-47b2-996a-fe8fe4e7f7a2",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "4bd4fde6-47e5-4299-b9df-fdea06798715",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a breast cancer?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "a1a58c69-ecaa-4dc0-b797-98839a35bb5e",
+        "name": "TRUE"
+      },
+      {
+        "id": "d64fae09-ae3c-41c3-a370-cc061a0c7542",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "8b62e71f-dd51-466d-acb1-c607e4d9c044",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a prostate cancer?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "da93df3c-299c-423e-87f2-57252b2ad105",
+        "name": "TRUE"
+      },
+      {
+        "id": "626cbf5e-8cf0-4116-9fd0-2d577696a989",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "bbb0cd3d-cb94-4378-acbb-92a30685ffc5",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a lung cancer?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "62ed51fd-33d9-4be5-8652-5c82fc573a06",
+        "name": "TRUE"
+      },
+      {
+        "id": "ccf4d0d3-ec62-41c5-8810-6f934f56827f",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "63081a05-d759-4ac6-9006-d8a35687d2d5",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a cervix cancer?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "b9dc461c-c8d3-470c-aeb4-58bfa26765a3",
+        "name": "TRUE"
+      },
+      {
+        "id": "bcfd6299-8e31-41bc-a7d7-b30ec5af4170",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "681507d5-5c66-4c12-a591-d8e15604f887",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a brain tumor?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "e69ec618-3360-4e1d-9055-d31f748f20e1",
+        "name": "TRUE"
+      },
+      {
+        "id": "e9572546-7619-4f89-a8dc-6932ee2deea2",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "7794a842-a669-4b7c-96cb-0120d24fde4f",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a gastrointestinal cancer?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "7dd0678a-10af-432e-a605-7a3332fbba18",
+        "name": "TRUE"
+      },
+      {
+        "id": "1335c1c4-74af-490b-af55-db4d9e30034d",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "f67ad213-f21d-43bb-b1b3-8337ca72588a",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a bladder cancer?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "7db5fa5d-7283-48fc-b89b-2799f021e542",
+        "name": "TRUE"
+      },
+      {
+        "id": "1228afbc-5d7c-4a37-8c36-47deac44fc43",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "21979c59-8cf5-46cd-9236-42255201c657",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a sarcoma?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "0ef134fb-bf42-4259-a0ed-ba1f1db1835b",
+        "name": "TRUE"
+      },
+      {
+        "id": "f266adde-2838-4411-abaa-17da1293c4bc",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "28cfeffa-54eb-4ac3-9005-11f4b4cc2759",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a liver cancer?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "30d88682-e6b7-4c8e-867f-c2d4b8026b49",
+        "name": "TRUE"
+      },
+      {
+        "id": "0176a8b9-9c96-4ba0-ac3d-d4b4b498954d",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "487662c6-a5f2-42e9-b3e1-6c7165e12f88",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Was the re-irradiation done to treat a metastasis?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "6b234581-d700-4bf8-83ef-8c9478ce5cd4",
+        "name": "TRUE"
+      },
+      {
+        "id": "2a4f7885-0d0c-4772-a16b-c30e3f5b31ec",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "c7a22b88-e529-4d92-bb73-976b8d9e3d23==a81d257c-8f53-49fe-8cf0-a83ec8166596",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "1b1d0ea1-f5da-4969-a0a6-2b47bd47ea0c",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient received radiation therapy with photons within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "c3e65a85-b47f-4a70-a9cd-4d13f5bd4f4e",
+        "name": "TRUE"
+      },
+      {
+        "id": "82fde92f-b073-4b60-bbc3-44422eaf7c97",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "acf33948-c67a-41d3-9bca-e9e21d35e5db",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient received radiation therapy with protons within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "c386a9ca-a705-44e8-bb21-68373256b975",
+        "name": "TRUE"
+      },
+      {
+        "id": "294e5af6-cfda-4f69-979f-1b21fa5e12c1",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "0d2758f0-2c41-4c8e-83ba-a72a06ca6b03",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient received radiation therapy with carbon ion radiation within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "707e8448-6b6e-4e1d-8f81-1499ed0faa11",
+        "name": "TRUE"
+      },
+      {
+        "id": "d98b0ae8-4ed6-4ca0-a569-80f89d3d31d3",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "fef6f420-2e61-4ef8-8858-6f058d19139a",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient received radiation therapy with boron neutron capture therapy within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "30a2663c-efae-4696-a08d-912bff5e41a3",
+        "name": "TRUE"
+      },
+      {
+        "id": "70c30645-74e7-4fb1-929c-b0da3dab8627",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "b87641b4-7475-4b4b-b765-d2bf6e2e52d4",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient received radiation therapy with brachytherapy within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "541ac9a3-40e3-41ec-9313-d2976b15a093",
+        "name": "TRUE"
+      },
+      {
+        "id": "a9cccc97-9d6a-489a-819f-7cdcb7d6b2b3",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "120a5bf7-6329-47eb-a4b9-48571452818e",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient received radiation therapy with electrons within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "017996dd-36a1-4c9b-b974-4415919c40a2",
+        "name": "TRUE"
+      },
+      {
+        "id": "fced23b8-8b21-47c7-888a-fa7ebb9b3b9b",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "3a6177b1-802d-4ea9-8c88-3693e265fd4f",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient received radiation therapy with kV photons within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "ce6ed2e1-8894-457d-9b18-e95da14a205b",
+        "name": "TRUE"
+      },
+      {
+        "id": "b1edeaea-0aee-460d-a44f-447c24d9e068",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "ae9f2be6-291b-4881-ad3e-1ae3d9a87a1d",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient received radiation therapy with VMAT/IMRT within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "1971845c-1f6b-4f98-ac6f-8e1b1567d4ca",
+        "name": "TRUE"
+      },
+      {
+        "id": "2019c85f-5a62-484d-8e8e-ce3ecf5fe84e",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "e4ba3edb-58b8-4ae5-a39f-f8443380c156",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient received radiation therapy with stereotactic radiotherapy within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "f8e3cadb-2980-4404-be3e-18e183f0ff6d",
+        "name": "TRUE"
+      },
+      {
+        "id": "f0bde32b-c0d9-4170-add9-aa66a242ecb5",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "28a3ce88-5b51-4681-99cc-b33d1c796853",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient received radiation therapy with lattice radiotherapy within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "96af6cca-5ece-4bb1-8367-21fd8c857207",
+        "name": "TRUE"
+      },
+      {
+        "id": "634639ff-2929-4beb-87f9-b3147ba64437",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "3eacdfdd-1471-40ba-abaf-fcc8c2f4c6f1",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. For the first course of radiation therapy - Is the total dose (Gy) reported?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "2e886688-46da-4ead-85d3-4cb907aa8b26",
+        "name": "TRUE"
+      },
+      {
+        "id": "003caa1b-bb1c-48a5-b43a-7752c6c608d0",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "dcfefebf-9028-40b0-947d-a3e2e53beef5",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. For the first course of radiation therapy - What is the total dose (Gy)?",
+    "topic_data": "number",
+    "categories": [],
+    "condition": "3eacdfdd-1471-40ba-abaf-fcc8c2f4c6f1==2e886688-46da-4ead-85d3-4cb907aa8b26",
+    "prompt": "INSTRUCTION: You are a helpful extractor. You select the correct number value for the topic. The topic of the extraction is '[TOPIC]'. QUESTION: The text for the extraction is '[TEXT]'. Provide the correct number value in curly brackets like this: '{NUMBERVALUE}'",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "f4d68b8b-6208-49ea-9295-dcc9de026735",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. For the first course of radiation therapy - Is the dose per fraction (Gy) reported?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "8d220e63-3126-43ae-bacb-002498c04ac0",
+        "name": "TRUE"
+      },
+      {
+        "id": "434dc47b-3f7b-4f6e-95b7-5fb1d88e0d0b",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "adf43a40-44fe-4688-b550-eab315c799af",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. For the first course of radiation therapy - What is the dose per fraction (Gy)?",
+    "topic_data": "number",
+    "categories": [],
+    "condition": "f4d68b8b-6208-49ea-9295-dcc9de026735==8d220e63-3126-43ae-bacb-002498c04ac0",
+    "prompt": "INSTRUCTION: You are a helpful extractor. You select the correct number value for the topic. The topic of the extraction is '[TOPIC]'. QUESTION: The text for the extraction is '[TEXT]'. Provide the correct number value in curly brackets like this: '{NUMBERVALUE}'",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "fa7f815d-fda1-485b-9912-6f689d661c84",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. For the second course of radiation therapy - Is the total dose (Gy) reported?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "99e438dc-d2ef-4b16-b879-cd8b845feb8f",
+        "name": "TRUE"
+      },
+      {
+        "id": "f898786e-1a8c-46fb-b3e3-4e4404ec191e",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "96459d9d-c016-422d-a82f-0ba3c5c3dc35",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. For the second course of radiation therapy - What is the total dose (Gy)?",
+    "topic_data": "number",
+    "categories": [],
+    "condition": "fa7f815d-fda1-485b-9912-6f689d661c84==99e438dc-d2ef-4b16-b879-cd8b845feb8f",
+    "prompt": "INSTRUCTION: You are a helpful extractor. You select the correct number value for the topic. The topic of the extraction is '[TOPIC]'. QUESTION: The text for the extraction is '[TEXT]'. Provide the correct number value in curly brackets like this: '{NUMBERVALUE}'",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "3c59e293-2f91-480b-8522-9f40414147cc",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. For the second course of radiation therapy - Is the dose per fraction (Gy) reported?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "5abfe7c9-6627-4880-9dbd-f86614220110",
+        "name": "TRUE"
+      },
+      {
+        "id": "f6d39077-9b2c-46a3-b09d-df8ed0cbcaa8",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "ae80c802-4ae6-4474-a35c-e9cdf064078a",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. For the second course of radiation therapy - What is the dose per fraction (in Gy)?",
+    "topic_data": "number",
+    "categories": [],
+    "condition": "3c59e293-2f91-480b-8522-9f40414147cc==5abfe7c9-6627-4880-9dbd-f86614220110",
+    "prompt": "INSTRUCTION: You are a helpful extractor. You select the correct number value for the topic. The topic of the extraction is '[TOPIC]'. QUESTION: The text for the extraction is '[TEXT]'. Provide the correct number value in curly brackets like this: '{NUMBERVALUE}'",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "fd801bf3-bb12-47f1-b123-a06643d4d508",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the radiation therapy was combined with surgery within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "0e5bf0c3-3da9-46b3-a314-31e5162e877e",
+        "name": "TRUE"
+      },
+      {
+        "id": "bbc9bf41-32f6-4eab-9d8d-0d596505d56c",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "88fd3962-1cd1-4f4e-b6f4-8f72558ac152",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the radiation therapy was combined with chemotherapy within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "922bd67e-e6ce-4263-ad50-d8afd7512d1b",
+        "name": "TRUE"
+      },
+      {
+        "id": "d43d92f4-5f73-46ef-bea9-a84e4e456a41",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "3f70b76d-487b-4ab8-a508-8aa72ab5c89d",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the radiation therapy was combined with immunotherapy within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "93c8c41c-172c-4a43-b5ab-6ce37aedbd86",
+        "name": "TRUE"
+      },
+      {
+        "id": "c8ab1e5a-0e90-4293-a2b7-423f18620539",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "21daec60-c66a-4f37-ad23-45828bd5b141",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the radiation therapy was combined with hyperthermia within the involved radiotherapy courses?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "1c078612-1d89-4e38-8c4f-5de0b55eb2e1",
+        "name": "TRUE"
+      },
+      {
+        "id": "9585609a-c6f6-4738-97d5-383a07af4e7a",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "af6bf18d-363b-4f86-955d-f63edb9c3998",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the re-irradiation led to improved tumor control?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "2f642e4e-5d87-4901-95d3-b19cc0ed38b1",
+        "name": "TRUE"
+      },
+      {
+        "id": "4e364b30-8311-4485-a8df-fca13d0b8630",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "ad93b082-f0c6-41db-87b4-f788550714dc",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the re-irradiation led to symptom relief?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "5b5bcbdb-d21a-4d91-9454-f678cd39f867",
+        "name": "TRUE"
+      },
+      {
+        "id": "4cd254bb-1322-42e4-81f1-51f89985b616",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "fd0de004-42ba-4342-b86c-932a147deab8",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the re-irradiation led to organ preservation?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "6d6f5f47-a959-4b7f-bad4-3e383c9c1a32",
+        "name": "TRUE"
+      },
+      {
+        "id": "639a2f4c-6698-4ce6-a470-bf24dcfe1fde",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "643fb1d1-7203-42cc-9f18-31e810d43335",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient had side-effects from the re-irradiation?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "e95fdf52-5426-4319-a435-2a803ed23b8a",
+        "name": "TRUE"
+      },
+      {
+        "id": "8142925b-4b6e-423a-ac00-d0e8399d7292",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "34430b3e-5fe2-449b-a156-e8295abee782",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient had a soft-tissue or bone necrosis as a result of the re-irradiation?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "e02d5a2f-906c-467a-a793-4e97d06dbb88",
+        "name": "TRUE"
+      },
+      {
+        "id": "ac739ec4-c827-48be-afb0-48828d814f9c",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "643fb1d1-7203-42cc-9f18-31e810d43335==e95fdf52-5426-4319-a435-2a803ed23b8a",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "399d9064-da0f-4e9e-b355-6ca301753ec4",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient had a carotid-blow-out as a result of the re-irradiation?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "04baf0d5-89b1-41e6-8a5b-09e5ef3273e5",
+        "name": "TRUE"
+      },
+      {
+        "id": "1a064b53-72d9-4370-ab03-94328e94b9cc",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "643fb1d1-7203-42cc-9f18-31e810d43335==e95fdf52-5426-4319-a435-2a803ed23b8a",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "b0886627-40f4-4521-80cb-c80724e9a9ff",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient had a central neuropathy in the brain as a result of the re-irradiation?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "58acc59a-0ded-4b98-8552-0ac751a801c3",
+        "name": "TRUE"
+      },
+      {
+        "id": "ee82fea7-128a-4998-8916-278a679f1f56",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "643fb1d1-7203-42cc-9f18-31e810d43335==e95fdf52-5426-4319-a435-2a803ed23b8a",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "d4c7b0ff-ffb5-4850-b5d4-9f7e85f89773",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient had a spinal cord neuropathy as a result of the re-irradiation?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "1eb6b157-d885-4814-9a94-ad1a51c38de7",
+        "name": "TRUE"
+      },
+      {
+        "id": "963962fe-f6a3-4e4b-9132-e704e2cb446f",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "643fb1d1-7203-42cc-9f18-31e810d43335==e95fdf52-5426-4319-a435-2a803ed23b8a",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "d8822cfc-709e-4311-8697-9d21fdf7099b",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient had a fistula as a result of the re-irradiation?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "295ffe93-4928-40a9-820c-17d85b2435d9",
+        "name": "TRUE"
+      },
+      {
+        "id": "b04e6790-d7ad-4a8c-bfbc-729e765ab843",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "643fb1d1-7203-42cc-9f18-31e810d43335==e95fdf52-5426-4319-a435-2a803ed23b8a",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "a134ea88-cd1f-45d8-98b4-b7a0244eb39f",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned that the patient had a tissue fibrosis as a result of the re-irradiation?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "7d0c8ced-4249-4837-87cd-df89d84038ee",
+        "name": "TRUE"
+      },
+      {
+        "id": "ed34945d-c1e4-4294-b933-ca5e7d520899",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "643fb1d1-7203-42cc-9f18-31e810d43335==e95fdf52-5426-4319-a435-2a803ed23b8a",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "9b6bedb4-5aec-4ee0-9df0-1d12f377dba0",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. Is it mentioned how much time had passed between the first and the second radiotherapy course?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "8cf9063f-2666-4844-8d5a-cbfec2c6231a",
+        "name": "TRUE"
+      },
+      {
+        "id": "896d36bf-46bc-4780-a543-51d73c299f8f",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "5c591610-90d6-4f8d-879c-dc9eeb72e39d",
+    "cdeVersion": 1,
+    "name": "This is a patient case of re-irradiation. How much time had passed between the first and the second radiotherapy course? Write first the number of units and then the unit with \"D\" for days \"W\" for weeks, \"M\" for months or \"Y\" for years. Be as precise as possible based on what is written in the report and use only one unit (e.g., \"15D\" and not \"2W and 1D\").",
+    "topic_data": "text",
+    "categories": [],
+    "condition": "9b6bedb4-5aec-4ee0-9df0-1d12f377dba0==8cf9063f-2666-4844-8d5a-cbfec2c6231a",
+    "prompt": "INSTRUCTION: You are a helpful extractor. You select the correct text value for the topic. The topic of the extraction is '[TOPIC]'. QUESTION: The text for the extraction is '[TEXT]'. Provide the correct text value in curly brackets like this: '{TEXTVALUE}'",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  },
+  {
+    "id": "fd0f05f7-2496-4871-8b24-62f57de2f750",
+    "cdeVersion": 1,
+    "name": "Is it mentioned that the patient has died?",
+    "topic_data": [
+      "TRUE",
+      "FALSE"
+    ],
+    "categories": [
+      {
+        "id": "f3ca2af9-93e9-4a63-9f8e-5b9d1eccfa42",
+        "name": "TRUE"
+      },
+      {
+        "id": "30145ffe-b6e4-4bfe-8ea9-1ec16a8b0ce6",
+        "name": "FALSE"
+      }
+    ],
+    "condition": "1da2d323-f495-4303-bbbd-39d8c4a8e335==4577f50f-c1c4-464f-87fb-3e5d5f0bb3c8",
+    "prompt": "INSTRUCTION: You are a helpful classifier. You select the correct category for a piece of text. The topic of the classification is '[TOPIC]'. The allowed categories are '[CATEGORIES]'. QUESTION: The text to be classified is '[TEXT]'. Choose exactly one of the allowed categories and provide only the answer option in curly brackets like this: '{ANSWERLETTER}' If the evidence is ambiguous, choose the better-supported of the two options.",
+    "outputparsing": "\\{(.*?)\\}",
+    "include_unclear": false,
+    "choice_symbols": "alphabetical",
+    "maxTokens": 1024,
+    "thinking_config": {},
+    "extraction_method": "llm"
+  }
+]

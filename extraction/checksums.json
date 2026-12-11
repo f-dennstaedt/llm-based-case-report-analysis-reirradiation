@@ -1,0 +1,11 @@
+{
+  "binary_protocol.py": "34a96ad0aa7b2f09dfca5d89d717d4597b8a75c3f2e5ca7b7be5e0fd766cd529",
+  "deepinfra_runner.py": "292c2f8f834a72ae5bed1b77089f1559c44d0cdc5434c1e6e448a51e79f7fe1b",
+  "input.csv": "945d0459efdba1c1d337c77a4769b9b79324fbbb2119cb3d406ea9cb4e692658",
+  "manuscript_columns.json": "3132c1bee305ccd968702dbcdc8b0e617b30ad574705e05705cf08565e2b771b",
+  "rows.json": "8c26a92442b1eb1a3ef9162074e7374aaa84a9fac9ea3c381334c102b39b1bae",
+  "run_all.py": "c345004d3a9e9c109c203aa13abb7848381f2f73fa643e2ab56a23e5e25bee06",
+  "run_groundtruth.py": "a1ac307c6730f4496e7a20c029694ee8baa0990802471420a222859c8d1344ae",
+  "topics.json": "27f0be05e537e0e014cbbd6a07f9247e232c094303f83ddedfeb693734739d01",
+  "validation_rows.json": "872993817b3448c56a1653761a344fbd3347fb4b92a8abf79d3a30a774c2084b"
+}

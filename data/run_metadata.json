@@ -1,0 +1,292 @@
+{
+  "run": {
+    "bundleSignature": "eb44af2dd8e4c81b59633400ab7a78e272e963bdac9b7efef441445dc73ee887",
+    "scope": "full",
+    "provider": "DeepInfra",
+    "settings": {
+      "model": "openai/gpt-oss-120b",
+      "reasoning_effort": "medium",
+      "temperature": 0,
+      "max_tokens": 1024,
+      "stream": false
+    },
+    "endpoint": "https://api.deepinfra.com/v1/openai/chat/completions",
+    "startedAt": "2026-11-10T10:19:17.766913+00:00"
+  },
+  "completion": {
+    "rows": 5728,
+    "bundleSignature": "eb44af2dd8e4c81b59633400ab7a78e272e963bdac9b7efef441445dc73ee887",
+    "scope": "full",
+    "provider": "DeepInfra",
+    "status": "completed",
+    "completedAt": "2026-11-11T20:40:15.970345+00:00"
+  },
+  "usage": {
+    "apiResponses": 43154,
+    "attempts": 43405,
+    "promptTokens": 18537181,
+    "completionTokens": 5362805,
+    "estimatedCostUsd": 1.597552547,
+    "responsesWithReportedCost": 43154
+  },
+  "field_status_counts": {
+    "f19119a8-213f-44b6-ae90-5d8e910a0365": {
+      "answered": 5728
+    },
+    "1cfd9b8d-da74-4b16-907d-4d36b13a8690": {
+      "answered": 5728
+    },
+    "a7e0dbb0-ed3c-4396-8a96-bf554f1e3c6f": {
+      "condition-skipped": 1415,
+      "answered": 4312,
+      "no-final-answer": 1
+    },
+    "1da2d323-f495-4303-bbbd-39d8c4a8e335": {
+      "condition-skipped": 4884,
+      "answered": 844
+    },
+    "497412a3-b5b0-47a7-8369-d227595b5a2f": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "5e47edf9-40ca-4175-9e82-6a831cb618aa": {
+      "condition-skipped": 5347,
+      "answered": 381
+    },
+    "e0bea31b-a38a-421e-864d-516782b3bef1": {
+      "condition-skipped": 5163,
+      "answered": 562,
+      "invalid-number": 3
+    },
+    "995184c9-ab1a-43fb-b1e2-1b592724e04a": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "a1d1b323-564e-4c3d-b8e2-5a8d24bc72e0": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "faaef314-8f9c-4ebe-8ceb-7776014ccd82": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "6810687a-915e-43a7-87bf-d2397c4631ad": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "1d0bb811-84aa-44c5-9400-5436613ecd46": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "c7a22b88-e529-4d92-bb73-976b8d9e3d23": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "2a6d4627-7a05-4552-825d-66d29317a499": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "885b02f6-7a4b-4e77-9ee2-abcd1b5c07dc": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "6ce4bf2b-2a36-41b0-9331-8e24dce48364": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "4bd4fde6-47e5-4299-b9df-fdea06798715": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "8b62e71f-dd51-466d-acb1-c607e4d9c044": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "bbb0cd3d-cb94-4378-acbb-92a30685ffc5": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "63081a05-d759-4ac6-9006-d8a35687d2d5": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "681507d5-5c66-4c12-a591-d8e15604f887": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "7794a842-a669-4b7c-96cb-0120d24fde4f": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "f67ad213-f21d-43bb-b1b3-8337ca72588a": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "21979c59-8cf5-46cd-9236-42255201c657": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "28cfeffa-54eb-4ac3-9005-11f4b4cc2759": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "487662c6-a5f2-42e9-b3e1-6c7165e12f88": {
+      "condition-skipped": 5205,
+      "answered": 523
+    },
+    "1b1d0ea1-f5da-4969-a0a6-2b47bd47ea0c": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "acf33948-c67a-41d3-9bca-e9e21d35e5db": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "0d2758f0-2c41-4c8e-83ba-a72a06ca6b03": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "fef6f420-2e61-4ef8-8858-6f058d19139a": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "b87641b4-7475-4b4b-b765-d2bf6e2e52d4": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "120a5bf7-6329-47eb-a4b9-48571452818e": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "3a6177b1-802d-4ea9-8c88-3693e265fd4f": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "ae9f2be6-291b-4881-ad3e-1ae3d9a87a1d": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "e4ba3edb-58b8-4ae5-a39f-f8443380c156": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "28a3ce88-5b51-4681-99cc-b33d1c796853": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "3eacdfdd-1471-40ba-abaf-fcc8c2f4c6f1": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "dcfefebf-9028-40b0-947d-a3e2e53beef5": {
+      "condition-skipped": 5608,
+      "answered": 111,
+      "invalid-number": 8,
+      "invalid-format": 1
+    },
+    "f4d68b8b-6208-49ea-9295-dcc9de026735": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "adf43a40-44fe-4688-b550-eab315c799af": {
+      "condition-skipped": 5680,
+      "answered": 48
+    },
+    "fa7f815d-fda1-485b-9912-6f689d661c84": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "96459d9d-c016-422d-a82f-0ba3c5c3dc35": {
+      "condition-skipped": 5569,
+      "answered": 149,
+      "invalid-number": 10
+    },
+    "3c59e293-2f91-480b-8522-9f40414147cc": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "ae80c802-4ae6-4474-a35c-e9cdf064078a": {
+      "condition-skipped": 5637,
+      "answered": 89,
+      "invalid-number": 2
+    },
+    "fd801bf3-bb12-47f1-b123-a06643d4d508": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "88fd3962-1cd1-4f4e-b6f4-8f72558ac152": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "3f70b76d-487b-4ab8-a508-8aa72ab5c89d": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "21daec60-c66a-4f37-ad23-45828bd5b141": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "af6bf18d-363b-4f86-955d-f63edb9c3998": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "ad93b082-f0c6-41db-87b4-f788550714dc": {
+      "condition-skipped": 5163,
+      "answered": 564,
+      "no-final-answer": 1
+    },
+    "fd0de004-42ba-4342-b86c-932a147deab8": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "643fb1d1-7203-42cc-9f18-31e810d43335": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "34430b3e-5fe2-449b-a156-e8295abee782": {
+      "condition-skipped": 5625,
+      "answered": 103
+    },
+    "399d9064-da0f-4e9e-b355-6ca301753ec4": {
+      "condition-skipped": 5625,
+      "answered": 103
+    },
+    "b0886627-40f4-4521-80cb-c80724e9a9ff": {
+      "condition-skipped": 5625,
+      "answered": 103
+    },
+    "d4c7b0ff-ffb5-4850-b5d4-9f7e85f89773": {
+      "condition-skipped": 5625,
+      "answered": 103
+    },
+    "d8822cfc-709e-4311-8697-9d21fdf7099b": {
+      "condition-skipped": 5625,
+      "answered": 103
+    },
+    "a134ea88-cd1f-45d8-98b4-b7a0244eb39f": {
+      "condition-skipped": 5625,
+      "answered": 103
+    },
+    "9b6bedb4-5aec-4ee0-9df0-1d12f377dba0": {
+      "condition-skipped": 5163,
+      "answered": 565
+    },
+    "5c591610-90d6-4f8d-879c-dc9eeb72e39d": {
+      "condition-skipped": 5525,
+      "answered": 200,
+      "invalid-interval": 3
+    },
+    "fd0f05f7-2496-4871-8b24-62f57de2f750": {
+      "condition-skipped": 5163,
+      "answered": 565
+    }
+  },
+  "technical_status": {
+    "answered": 43125,
+    "condition-skipped": 306254,
+    "no-final-answer": 2,
+    "invalid-number": 23,
+    "invalid-format": 1,
+    "invalid-interval": 3
+  }
+}
